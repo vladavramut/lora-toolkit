@@ -104,4 +104,4 @@ Always verify with regional regulations and certified equipment.
 ## Author
 
 Vlad Avramut  
-https://vladavramut.com
+https://vlad-avramut.com
